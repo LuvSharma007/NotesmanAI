@@ -30,7 +30,6 @@ export default async function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased font-mono`}
       >
-
         <ThemeProvider
           attribute="class"
           defaultTheme="system"

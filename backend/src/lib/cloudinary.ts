@@ -13,7 +13,6 @@ const uploadOnCloudinary = async (localFilePath: string)=>{
             throw new Error("No file path found")
         }
         
-        
         const response = await cloudinary.uploader.upload(localFilePath,{
             resource_type:"raw",
             folder:'notesman-fullstack',

@@ -50,7 +50,6 @@ export function LoginForm({
     }
   }
 
-
   const handleGoogleLogin = async()=>{
     try {
       await authClient.signIn.social({

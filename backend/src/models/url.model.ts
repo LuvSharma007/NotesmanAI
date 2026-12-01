@@ -1,6 +1,4 @@
 import mongoose, { Model, Schema } from "mongoose"
-import { isArray } from "util";
-import { lowercase } from "zod";
 
 interface IUrlItem {
     link:string,

@@ -12,7 +12,6 @@ const Mainchat = () => {
   // console.log(sources);
 
 
-
  return (
   <div className='relative h-full'>
     <div className='flex flex-col gap-3 text-center w-full h-full p-0'>

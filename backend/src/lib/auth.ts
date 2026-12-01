@@ -39,7 +39,7 @@ const createResetEmailTemplate = (resetUrl: string, userName: string) => {
 export const auth = betterAuth({
     database: mongodbAdapter(mongodb),
     baseURL: process.env.NODE_ENV === "production" ? process.env.BETTER_AUTH_URL : "http://localhost:4000" ,
-
+    secret: process.env.BETTER_AUTH_SECRET, 
     emailAndPassword: {
         enabled: true,
         resetPasswordTokenExpiresIn: 3600,

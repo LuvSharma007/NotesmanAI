@@ -110,10 +110,10 @@ export const useChats = () => {
             })
 
             if (!res.body) {
-                console.log("No response body received from the stream");
+                // console.log("No response body received from the stream");
                 return;
             }
-            console.log("resquest to backend",res);
+            // console.log("resquest to backend",res);
             
 
             const convId = res.headers.get('X-Conversation-Id')
@@ -285,7 +285,7 @@ export const useChats = () => {
 
             const messagesData = await messageResponse.json()
             const sourceData = await sourcesResponse.json()
-            console.log("messagesData:", messagesData);
+            // console.log("messagesData:", messagesData);
             // console.log("sourceType:", sourceData);
 
             if (messagesData.success && sourceData.success &&
@@ -302,7 +302,7 @@ export const useChats = () => {
                 diagramData:msg.diagramData                
             }))
             setMessages(messages)
-            console.log(messages);
+            // console.log(messages);
             
 
             const sources: Source[] = sourceData.sources.map((source: Source) => ({
